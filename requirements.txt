@@ -1,0 +1,10 @@
+streamlit==1.55.0
+streamlit-webrtc==0.61.1
+deepface==0.0.93
+tensorflow==2.13.1
+opencv-python==4.11.0.86
+protobuf==4.24.4
+av==16.1.0
+numpy==1.24.3
+pandas==2.3.3
+pillow==12.1.1
